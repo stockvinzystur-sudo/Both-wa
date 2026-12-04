@@ -1,0 +1,10 @@
+{
+  "name": "bot-wa",
+  "version": "1.0.0",
+  "description": "Bot WhatsApp aman berbasis WhatsApp Cloud API resmi Meta",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.2" }
+}
