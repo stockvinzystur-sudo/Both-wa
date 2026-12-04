@@ -30,3 +30,11 @@ Environment variable yang wajib diisi di Vercel (Project Settings > Environment 
 - `APP_SECRET` — dari Meta for Developers
 
 Setelah deploy, daftarkan `https://<domain-vercel-mu>/webhook` sebagai Callback URL di Meta, dengan Verify Token yang sama.
+
+## Deploy ke Railway (pilihan utama)
+1. Login ke railway.app dengan GitHub
+2. New Project > Deploy from GitHub repo > pilih `Both-wa`
+3. Di tab Variables, isi `VERIFY_TOKEN`, `WHATSAPP_TOKEN`, `PHONE_NUMBER_ID`, `APP_SECRET`
+4. Di Settings > Networking, klik Generate Domain
+5. Daftarkan `https://<domain-railway-mu>/webhook` di Meta for Developers
+Railway membaca `railway.json` di repo ini: start `npm start`, healthcheck di `/`.
