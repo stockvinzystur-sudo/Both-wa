@@ -19,3 +19,14 @@ Bot WhatsApp aman berbasis **WhatsApp Cloud API resmi Meta** (bukan library tida
 - Jangan commit `.env`
 - Ganti `VERIFY_TOKEN` dengan string acak panjang
 - `APP_SECRET` wajib agar verifikasi tanda tangan aktif
+
+## Deploy ke Vercel
+Repo ini sudah siap deploy ke Vercel (ada `vercel.json` dan `api/index.js`).
+
+Environment variable yang wajib diisi di Vercel (Project Settings > Environment Variables):
+- `VERIFY_TOKEN` — string acak panjang buatanmu sendiri
+- `WHATSAPP_TOKEN` — dari Meta for Developers
+- `PHONE_NUMBER_ID` — dari Meta for Developers
+- `APP_SECRET` — dari Meta for Developers
+
+Setelah deploy, daftarkan `https://<domain-vercel-mu>/webhook` sebagai Callback URL di Meta, dengan Verify Token yang sama.
